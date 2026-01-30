@@ -1,0 +1,3 @@
+# Notes only: GPU installs require index-url; do NOT pip install this file directly.
+# Example (Linux):
+# pip install --index-url https://download.pytorch.org/whl/cu13.0.html "torch==2.9.0+cu13.0" torchvision

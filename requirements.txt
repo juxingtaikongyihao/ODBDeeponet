@@ -1,0 +1,6 @@
+# Base runtime requirements (do NOT include torch wheel here; install torch separately)
+numpy>=1.23
+tqdm>=4.64
+tensorboard>=2.12
+scipy>=1.9
+typing-extensions>=4.0
